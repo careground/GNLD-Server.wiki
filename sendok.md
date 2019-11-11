@@ -16,7 +16,7 @@ authorization : token
 
 ```json
 {
-    message : "success"
+    "message" : "success"
 }
 ```
 
@@ -24,7 +24,7 @@ authorization : token
 
 ```json
 {
-    message: 'database failure'
+    "message" : "database failure"
 }
 ```
 

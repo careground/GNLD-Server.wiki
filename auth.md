@@ -16,8 +16,13 @@ Content-Type: application/json
 
 ```json
 {
-	"email" : "twice",
-	"password" : "1234"
+	"email" : "twice@gmail.com",
+	"password" : "1234",
+	"name" : "강수자",
+	"phone" : "010-1234-1234",
+	"birth" : "1966년 10월 03일",
+	"address" : "용산구 한강대로 100",
+	"emergency_phone" : "010-1234-3456",
 }
 ```
 
@@ -56,7 +61,7 @@ Content-Type: application/json
 
 ```json
 {
-	"email" : "twice",
+	"email" : "twice@gmail.com",
 	"password" : "1234"
 }
 ```

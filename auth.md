@@ -16,8 +16,8 @@ Content-Type: application/json
 
 ```json
 {
-	"id" : "twice",
-	"passwd" : "1234"
+	"email" : "twice",
+	"password" : "1234"
 }
 ```
 
@@ -56,8 +56,8 @@ Content-Type: application/json
 
 ```json
 {
-	"id" : "twice",
-	"passwd" : "1234"
+	"email" : "twice",
+	"password" : "1234"
 }
 ```
 
@@ -65,8 +65,8 @@ Content-Type: application/json
 
 ```json
 {
-	"id" : "twice",
-	"passwd" : "1234",
+	"email" : "twice",
+	"password" : "1234",
     "fcm_token" : "fcm토큰값"
 }
 ```

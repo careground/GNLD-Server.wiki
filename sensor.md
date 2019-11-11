@@ -19,7 +19,7 @@ authorization : token
     "soil_water" : "화분 토양 수분",
     "temperature" : "주변 온도",
     "humidity" : "주변 습도",
-    "fine_dust" : "주변 미세먼지 농도(PM2.5로 저장해주세요)",
+    "fine_dust" : "주변 미세먼지 농도(PM10로 저장해주세요)",
     "co_gas" : "주변 일산화탄소 농도"
 }
 ```

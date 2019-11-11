@@ -40,49 +40,6 @@ Content-Type: application/json
 ```
 
 
-
-## 이메일 중복체크
-
-| 메소드 | 경로          | 짧은 설명       |
-| ------ | ------------- | --------------- |
-| POST   | /signup/check | 아이디 중복체크 |
-
-### 요청 헤더
-
-```
-Content-Type: application/x-www-form-urlencoded
-```
-
-### 요청 바디
-
-```json
-{
-	"id" : "twice"
-}
-```
-
-### 응답 바디
-
-#### 이메일 중복체크 실패(아이디가 이미 있을 경우)
-
-```json
-{
-    "message": "Already Exists"
-}
-```
-
-#### 이메일 중복체크 성공
-
-```json
-{
-    "message": "success"
-}
-```
-
-
-
-
-
 ## 로그인
 
 | 메소드 | 경로    | 짧은 설명 |

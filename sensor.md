@@ -63,3 +63,54 @@ authorization : token
 ```
 
 
+## 최근 sensor데이터 가져오기
+
+| 메소드 | 경로     | 짧은 설명                                               |
+| ------ | -------- | ------------------------------------------------------- |
+| GET    | /sensor | 센서 데이터 최근 1개 가져오기 |
+
+### 요청 헤더
+
+```
+authorization : token
+```
+
+#### 조회 성공 응답 바디
+
+#### 데이터 성공 설명 [true는 정상, false는 위험]
+
+```json
+{
+    "message": "success",
+    "soil_water": true(또는 false),
+    "temperature": true(또는 false),
+    "fine_dust": true(또는 false),
+    "co_gas": true(또는 false)
+}
+```
+
+
+#### 데이터 가져오기 성공
+
+```json
+{
+    "message": "success",
+    "soil_water": true,
+    "temperature": true,
+    "fine_dust": true,
+    "co_gas": false
+}
+```
+
+#### 해당 데이터가 존재하지 않을 때
+
+```json
+{
+    "message": "get data fail"
+}
+```
+
+
+
+
+
